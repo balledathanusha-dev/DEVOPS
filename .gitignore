@@ -1,0 +1,6 @@
+# Node dependencies
+node_modules/
+
+# Local/temporary backup folders
+backup/
+*.txt
