@@ -1,0 +1,39 @@
+name: Build Pipeline
+
+on:
+  push:
+    branches:
+      - main
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+
+    steps:
+      # Step 1: Checkout the code
+      - name: Checkout Code
+        uses: actions/checkout@v4
+
+      # Step 2: Set up Node.js
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: '18'
+
+      # Step 3: Install dependencies
+      - name: Install Dependencies
+        run: npm install
+
+      # Step 4: Run Application Tests
+      - name: Run Tests
+        run: npm test
+
+      # Step 5: Build Docker Image
+      - name: Build Docker Image
+        run: docker build -t o2h-app .
+
+      # Step 6: Deploy Application (Simulation)
+      - name: Deploy Application
+        run: |
+          echo "Deploying application to host server..."
+          echo "Application deployed successfully!"
