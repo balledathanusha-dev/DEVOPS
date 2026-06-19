@@ -198,3 +198,6 @@ GitHub Actions is an event-driven automation platform built directly into GitHub
 2. **Automated Unit Tests**: Catches regression bugs as early as possible before merging code.
 3. **Build Artifact Creation / Containerization**: Ensures that a deployable package (e.g., Docker image or zip) is built in a clean, consistent environment.
 4. **Deployment to Staging**: Automatically updates a testing environment so QA or developers can review the changes.
+
+## Feature: Homepage
+- Modern web portal design is configured and documented in the repository.
